@@ -13,3 +13,7 @@
 ## 来源
 
 个人角色资产流程来自 [DoraRabbitYan/personal-ip-image-pack](https://github.com/DoraRabbitYan/personal-ip-image-pack)，品牌全案来自用户提供的 ip-quanan-skill，小黑插画来自 [Ian 的 ian-xiaohei-illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations)。上游授权与素材使用说明按各模块分别适用。
+
+## 仓库用途
+
+生成ip形象以及对应动画和视频。本技能提供角色设定、视觉素材与配图，供后续动画和视频制作使用。
