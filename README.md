@@ -10,9 +10,6 @@
 
 在 Codex 中启用插件 ip-xingxiang，附上素材并发送上表示例。实际出图需要可用的图像生成工具。手动安装技能时，将 skills/ip-xingxiang 整个目录复制到用户技能目录，保留 modules 子目录。插件入口位于 .codex-plugin/plugin.json。
 
-## 来源
-
-个人角色资产流程来自 [DoraRabbitYan/personal-ip-image-pack](https://github.com/DoraRabbitYan/personal-ip-image-pack)，品牌全案来自用户提供的 ip-quanan-skill，小黑插画来自 [Ian 的 ian-xiaohei-illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations)。上游授权与素材使用说明按各模块分别适用。
 
 ## 仓库用途
 
